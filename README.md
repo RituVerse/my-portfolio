@@ -69,29 +69,7 @@ portfolio/
 
 ---
 
-## 🚀 Getting Started
 
-### View Locally
-
-```bash
-# 1. Clone this repo
-git clone https://github.com/RituVerse/portfolio.git
-
-# 2. Open the folder
-cd portfolio
-
-# 3. Open index.html in your browser
-# Just double-click index.html — no build step needed!
-```
-
-### Deploy Free
-
-You can host this for free on:
-- **GitHub Pages** — Push to repo → Settings → Pages → Deploy from `main`
-- **Netlify** — Drag & drop the folder at netlify.com/drop
-- **Vercel** — Import GitHub repo at vercel.com
-
----
 
 ## 📸 Sections
 
@@ -118,14 +96,6 @@ You can host this for free on:
 - Mobile-first responsive design
 
 ---
-
-## 🔮 Coming Soon
-
-- [ ] Calculator App project
-- [ ] Weather Dashboard project
-- [ ] Dark/Light mode toggle
-- [ ] Blog section
-- [ ] Real resume PDF linked
 
 ---
 
