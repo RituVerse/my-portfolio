@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ritu Yadav | Portfolio</title>
+  <link rel="stylesheet" href="port.css"/>
+  <!-- Google Fonts: Syne (display) + Fira Code (mono) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Fira+Code:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- =========== CUSTOM CURSOR =========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- =========== PARTICLE CANVAS =========== -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- =========== NAVBAR =========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-name">RY</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#journey" class="nav-link">Journey</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- =========== HERO SECTION =========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Open to opportunities</span>
+      </div>
+      <div class="hero-greeting reveal-up delay-1">
+        <span class="greeting-text">Hello, World! 👋</span>
+      </div>
+      <h1 class="hero-title reveal-up delay-2">
+        I'm <span class="name-highlight">Ritu Yadav</span>
+      </h1>
+      <div class="hero-typing reveal-up delay-3">
+        <span class="typing-prefix">&gt;_&nbsp;</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal-up delay-4">
+        B.Tech ECE Student at Lucknow University · Building the future one line of code at a time · Lucknow, UP 🇮🇳
+      </p>
+      <div class="hero-cta reveal-up delay-5">
+        <a href="#projects" class="btn-primary">
+          <i class="ph ph-code"></i>
+          View My Work
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <i class="ph ph-paper-plane-tilt"></i>
+          Get In Touch
+        </a>
+      </div>
+      <div class="hero-socials reveal-up delay-6">
+        <a href="https://github.com/RituVerse" target="_blank" class="social-link" title="GitHub">
+          <i class="ph ph-github-logo"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ritu-yadav-71b887382" target="_blank" class="social-link" title="LinkedIn">
+          <i class="ph ph-linkedin-logo"></i>
+        </a>
+        <a href="mailto:rituyadav959743@gmail.com" class="social-link" title="Email">
+          <i class="ph ph-envelope-simple"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right delay-2">
+      <div class="avatar-wrapper">
+        <div class="avatar-glow"></div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-core">
+          <div class="avatar-initials">RY</div>
+          <div class="avatar-code-snippet">
+            <div class="code-line"><span class="c-purple">const</span> <span class="c-blue">dev</span> = {</div>
+            <div class="code-line">&nbsp; name: <span class="c-green">"Ritu"</span>,</div>
+            <div class="code-line">&nbsp; passion: <span class="c-green">"coding"</span>,</div>
+            <div class="code-line">&nbsp; status: <span class="c-orange">"learning"</span></div>
+            <div class="code-line">};</div>
+          </div>
+        </div>
+        <!-- Floating tech tags -->
+        <div class="float-tag tag-html">HTML</div>
+        <div class="float-tag tag-css">CSS</div>
+        <div class="float-tag tag-js">JS</div>
+        <div class="float-tag tag-c">C</div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- =========== ABOUT SECTION =========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 01. about</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal-left">
+          <div class="about-card-header">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="terminal-title">about_ritu.txt</span>
+          </div>
+          <div class="about-text">
+            <p>
+              Hey there! I'm <strong>Ritu Yadav</strong>, a first-year B.Tech ECE student at Lucknow University with a fiery passion for technology and web development. Though I'm just getting started, every line of code I write fuels my excitement for what's possible.
+            </p>
+            <p>
+              I'm currently on an exciting journey — learning <strong>C</strong> for the foundations of programming, and building real things with <strong>HTML, CSS, and JavaScript</strong>. There's something magical about turning ideas into interactive experiences that people can actually use.
+            </p>
+            <p>
+              I believe in learning by doing — building projects, breaking things, and growing through every bug I squash. My goal? To become a full-stack developer who creates impactful digital experiences. The journey has just begun! 🚀
+            </p>
+          </div>
+        </div>
+        <div class="about-stats reveal-right">
+          <div class="stat-card glass">
+            <div class="stat-icon"><i class="ph ph-student"></i></div>
+            <div class="stat-info">
+              <h3>B.Tech ECE</h3>
+              <p>1st Year, 2nd Semester</p>
+              <span>Lucknow University</span>
+            </div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-icon"><i class="ph ph-map-pin"></i></div>
+            <div class="stat-info">
+              <h3>Location</h3>
+              <p>Lucknow, Uttar Pradesh</p>
+              <span>India 🇮🇳</span>
+            </div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-icon"><i class="ph ph-target"></i></div>
+            <div class="stat-info">
+              <h3>Focus Area</h3>
+              <p>Web Development</p>
+              <span>+ Problem Solving</span>
+            </div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-icon"><i class="ph ph-lightning"></i></div>
+            <div class="stat-info">
+              <h3>Status</h3>
+              <p>Actively Learning</p>
+              <span>Level: Beginner → Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== SKILLS SECTION =========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 02. skills</span>
+        <h2 class="section-title">My Tech Stack</h2>
+        <p class="section-subtitle">Tools & technologies I work with</p>
+      </div>
+
+      <div class="skills-categories">
+        <!-- Programming -->
+        <div class="skill-category reveal-up delay-1">
+          <div class="category-label">
+            <i class="ph ph-terminal-window"></i>
+            Programming Languages
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card glass">
+              <div class="skill-icon c-lang">C</div>
+              <div class="skill-details">
+                <span class="skill-name">C Language</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="60">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">60%</span>
+                </div>
+                <span class="skill-tag">Foundations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Dev -->
+        <div class="skill-category reveal-up delay-2">
+          <div class="category-label">
+            <i class="ph ph-globe"></i>
+            Web Development
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card glass">
+              <div class="skill-icon html-icon">
+                <i class="ph ph-file-html"></i>
+              </div>
+              <div class="skill-details">
+                <span class="skill-name">HTML5</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="75">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">75%</span>
+                </div>
+                <span class="skill-tag">Structure</span>
+              </div>
+            </div>
+            <div class="skill-card glass">
+              <div class="skill-icon css-icon">
+                <i class="ph ph-file-css"></i>
+              </div>
+              <div class="skill-details">
+                <span class="skill-name">CSS3</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="70">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">70%</span>
+                </div>
+                <span class="skill-tag">Styling</span>
+              </div>
+            </div>
+            <div class="skill-card glass">
+              <div class="skill-icon js-icon">JS</div>
+              <div class="skill-details">
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="50">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">50%</span>
+                </div>
+                <span class="skill-tag">Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category reveal-up delay-3">
+          <div class="category-label">
+            <i class="ph ph-wrench"></i>
+            Tools & Platforms
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card glass">
+              <div class="skill-icon github-icon">
+                <i class="ph ph-github-logo"></i>
+              </div>
+              <div class="skill-details">
+                <span class="skill-name">GitHub</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="65">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">65%</span>
+                </div>
+                <span class="skill-tag">Version Control</span>
+              </div>
+            </div>
+            <div class="skill-card glass">
+              <div class="skill-icon vscode-icon">
+                <i class="ph ph-code"></i>
+              </div>
+              <div class="skill-details">
+                <span class="skill-name">VS Code</span>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar" data-level="80">
+                    <div class="skill-fill"></div>
+                  </div>
+                  <span class="skill-level">80%</span>
+                </div>
+                <span class="skill-tag">Editor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== PROJECTS SECTION =========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 03. projects</span>
+        <h2 class="section-title">My Work</h2>
+        <p class="section-subtitle">Things I've built while learning</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass reveal-up delay-1">
+          <div class="project-card-top">
+            <div class="project-number">01</div>
+            <div class="project-links">
+              <a href="https://github.com/RituVerse" target="_blank" class="project-link" title="GitHub">
+                <i class="ph ph-github-logo"></i>
+              </a>
+              <a href="#" class="project-link" title="Live Demo">
+                <i class="ph ph-arrow-square-out"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-icon">
+            <i class="ph ph-layout"></i>
+          </div>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">
+            A fully responsive personal portfolio built with HTML, CSS, and JavaScript. Features smooth scroll, animations, contact form, and modern glassmorphism design — showcasing my beginner-to-intermediate web dev skills.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive</span>
+          </div>
+          <div class="project-status live">
+            <span class="status-dot"></span> Live Project
+          </div>
+        </div>
+
+        <!-- Project 2 – Coming Soon -->
+        <div class="project-card glass coming-soon reveal-up delay-2">
+          <div class="project-card-top">
+            <div class="project-number">02</div>
+            <div class="coming-badge">
+              <i class="ph ph-clock"></i> Soon
+            </div>
+          </div>
+          <div class="project-icon">
+            <i class="ph ph-calculator"></i>
+          </div>
+          <h3 class="project-title">Interactive Calculator App</h3>
+          <p class="project-desc">
+            A sleek, functional calculator app with a modern UI, keyboard support, and history tracking — built using HTML, CSS, and vanilla JavaScript.
+          </p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">DOM</span>
+            <span class="tag">CSS Grid</span>
+          </div>
+          <div class="project-status upcoming">
+            <span class="status-dot"></span> In Progress
+          </div>
+        </div>
+
+        <!-- Project 3 – Coming Soon -->
+        <div class="project-card glass coming-soon reveal-up delay-3">
+          <div class="project-card-top">
+            <div class="project-number">03</div>
+            <div class="coming-badge">
+              <i class="ph ph-clock"></i> Soon
+            </div>
+          </div>
+          <div class="project-icon">
+            <i class="ph ph-weather-sun"></i>
+          </div>
+          <h3 class="project-title">Weather Dashboard</h3>
+          <p class="project-desc">
+            A real-time weather app integrating an API to fetch live weather data, with a clean UI and animated weather icons for different conditions.
+          </p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">API</span>
+            <span class="tag">JSON</span>
+          </div>
+          <div class="project-status upcoming">
+            <span class="status-dot"></span> Planned
+          </div>
+        </div>
+      </div>
+
+      <!-- GitHub CTA -->
+      <div class="github-cta reveal-up delay-4">
+        <div class="github-cta-inner glass">
+          <i class="ph ph-github-logo"></i>
+          <div>
+            <h4>More coming to GitHub</h4>
+            <p>Watch my repos grow as I learn & build more</p>
+          </div>
+          <a href="https://github.com/RituVerse" target="_blank" class="btn-outline">
+            Visit GitHub <i class="ph ph-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== JOURNEY / LEARNING PATH =========== -->
+  <section class="journey section" id="journey">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 04. journey</span>
+        <h2 class="section-title">My Learning Path</h2>
+        <p class="section-subtitle">Every expert was once a beginner</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot active">
+            <i class="ph ph-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2025 — Present</div>
+            <h3>Started B.Tech in ECE</h3>
+            <p>Enrolled at Lucknow University. Discovered my passion for programming through my first C language class. The logic clicked and I was hooked!</p>
+            <div class="timeline-tags">
+              <span>C Programming</span>
+              <span>Engineering Fundamentals</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot active">
+            <i class="ph ph-code"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2025 — Ongoing</div>
+            <h3>Entered the Web Dev World</h3>
+            <p>Started self-learning HTML & CSS. Built my first webpage and felt the magic of seeing a design come alive in the browser. Now diving deep into JavaScript!</p>
+            <div class="timeline-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot active">
+            <i class="ph ph-github-logo"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2025 — Ongoing</div>
+            <h3>Joined GitHub & Open Source</h3>
+            <p>Created my GitHub profile <strong>@RituVerse</strong>. Started versioning my projects, writing READMEs, and exploring the open-source ecosystem.</p>
+            <div class="timeline-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Version Control</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot pulse">
+            <i class="ph ph-rocket-launch"></i>
+          </div>
+          <div class="timeline-card glass future-card">
+            <div class="timeline-badge future">2025 — Target</div>
+            <h3>Full-Stack Developer 🎯</h3>
+            <p>My next milestone: master React, learn Node.js, explore databases, and build full-stack applications. The roadmap is clear — the grind continues!</p>
+            <div class="timeline-tags">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>Databases</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Currently Learning Chips -->
+      <div class="currently-learning reveal-up">
+        <h3 class="cl-title">
+          <span class="blink-dot"></span>
+          Currently Exploring
+        </h3>
+        <div class="cl-chips">
+          <span class="cl-chip">JavaScript DOM</span>
+          <span class="cl-chip">CSS Animations</span>
+          <span class="cl-chip">Responsive Design</span>
+          <span class="cl-chip">Git & GitHub</span>
+          <span class="cl-chip">Data Structures (C)</span>
+          <span class="cl-chip">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== CONTACT SECTION =========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 05. contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's connect, collaborate, or just say hi!</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- Contact Info -->
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">
+            I'm always open to meeting fellow developers, learning opportunities, internships, or just having a great tech conversation. Drop me a message!
+          </p>
+          <div class="contact-cards">
+            <a href="mailto:rituyadav959743@gmail.com" class="contact-item glass">
+              <div class="contact-icon"><i class="ph ph-envelope-simple"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">rituyadav959743@gmail.com</span>
+              </div>
+              <i class="ph ph-arrow-right contact-arrow"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ritu-yadav-71b887382" target="_blank" class="contact-item glass">
+              <div class="contact-icon"><i class="ph ph-linkedin-logo"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Ritu Yadav</span>
+              </div>
+              <i class="ph ph-arrow-right contact-arrow"></i>
+            </a>
+            <a href="https://github.com/RituVerse" target="_blank" class="contact-item glass">
+              <div class="contact-icon"><i class="ph ph-github-logo"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">@RituVerse</span>
+              </div>
+              <i class="ph ph-arrow-right contact-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap glass reveal-right">
+          <div class="form-header">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span>send_message.js</span>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap">
+                <i class="ph ph-user"></i>
+                <input type="text" id="name" placeholder="John Doe" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <div class="input-wrap">
+                <i class="ph ph-envelope-simple"></i>
+                <input type="email" id="email" placeholder="hello@example.com" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class="ph ph-chat-dots"></i>
+                <input type="text" id="subject" placeholder="Let's collaborate!"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-text">
+                <i class="ph ph-paper-plane-tilt"></i>
+                Send Message
+              </span>
+              <span class="btn-loading" style="display:none">
+                <i class="ph ph-circle-notch spin"></i>
+                Sending...
+              </span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="ph ph-check-circle"></i>
+              Message sent! I'll reply soon 🎉
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-name">RY</span>
+            <span class="logo-bracket">/&gt;</span>
+          </div>
+          <p>Ritu Yadav · ECE Student & Aspiring Developer</p>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/RituVerse" target="_blank" class="social-link">
+            <i class="ph ph-github-logo"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/ritu-yadav-71b887382" target="_blank" class="social-link">
+            <i class="ph ph-linkedin-logo"></i>
+          </a>
+          <a href="mailto:rituyadav959743@gmail.com" class="social-link">
+            <i class="ph ph-envelope-simple"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          Crafted with <span class="heart">♥</span> by Ritu Yadav · 2025
+        </p>
+        <p class="footer-code">
+          <span class="c-purple">while</span>(<span class="c-blue">alive</span>) { <span class="c-green">learn()</span>; <span class="c-orange">build()</span>; <span class="c-blue">grow()</span>; }
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ph ph-arrow-up"></i>
+  </button>
+
+  <script src="port.js"></script>
+</body>
+</html>
